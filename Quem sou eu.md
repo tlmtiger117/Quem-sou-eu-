@@ -45,7 +45,7 @@
    - Grupos de aprendizado ruins(ninguém querendo fazer nada).
      
    - Não entender que pessoas são/apreendem de formas diferentes
-   - Achar que sabe de tudo mas não sabe nada(não ouve opinião dos outros)
+   - Achar que sabe de tudo(não ouve opinião dos outros e se acha superior)
 
 
 - Como me vejo no futuro:
@@ -58,7 +58,7 @@
    - Sou focado quando o objetivo é claro
    - Aprendo quando o grupo também aprende(ensinar)
    - Aprendo com os outros(ser ensinado)
-   - Gosto de troca de ideas("por que 'x' se temos 'y'?")
+   - Gosto da troca de ideas("por que 'x' se temos 'y'?")
    - Posso assumir a liderença se necessário(mas com um contexto claro antes)
    - Assumo que não sei de tudo e que estou disposto a aprender
 
