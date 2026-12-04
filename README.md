@@ -1,2 +1,2 @@
 # Quem-sou-eu-
-deixando a parte técnica de Lado.
+explain a bit of "who i me" and my objectives.
