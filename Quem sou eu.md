@@ -7,7 +7,7 @@
      ano as áreas de Pentest e rede de computadores. Ainda estou na escola (EMTI), mas
      isso não me impede de estudar quando tenho tempo sobrando.
 
-- Como entrei em Ciberseguraça?:
+- Como encontrei a Ciberseguraça?:
   
    - Essa é uma pergunta comum de se fazer para alguém que é ou pretende entrar na área,
      e o meu motivo é bem simples na verdade, e começou com um pensamento de:
